@@ -1,0 +1,20 @@
+{
+  "name": "mind-map-monorepo",
+  "version": "0.14.0",
+  "private": true,
+  "description": "思维导图monorepo项目",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter simple-mind-map build && pnpm --filter web build",
+    "build:lib": "pnpm --filter web buildLibrary",
+    "lint": "pnpm -r lint",
+    "format": "pnpm -r format"
+  },
+  "keywords": [
+    "mind-map",
+    "javascript",
+    "svg"
+  ],
+  "author": "街角小林",
+  "license": "MIT"
+}

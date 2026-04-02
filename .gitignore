@@ -4,3 +4,13 @@ dist_electron
 simple-mind-map/dist
 simple-mind-map/types
 utools/dist
+
+# pnpm
+.pnpm-debug.log
+.pnpm-store
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
